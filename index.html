@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tag — Pet Journal & Records</title>
+  <meta name="description" content="Tag is the daily companion for your pet's whole life — journal, vet records, travel mode, and a printed yearbook. iPhone app coming soon." />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cream:      #F7F2E9;
+      --rust:       #B06A47;
+      --rust-dark:  #8A5037;
+      --ink:        #2C2C2C;
+      --ink-light:  #6B6056;
+      --rule:       #E0D8CC;
+      --card-bg:    #EDE7D9;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+
+    /* ── NAV ─────────────────────────────────────────────── */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--rule);
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .nav-logo {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: var(--rust);
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+    .nav-links { display: flex; gap: 1.5rem; }
+    .nav-links a {
+      font-size: 0.9rem;
+      color: var(--ink-light);
+      text-decoration: none;
+    }
+    .nav-links a:hover { color: var(--rust); }
+
+    /* ── HERO ────────────────────────────────────────────── */
+    .hero {
+      text-align: center;
+      padding: 5rem 1.5rem 4rem;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .hero-eyebrow {
+      font-size: 0.8rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--rust);
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 6vw, 3.5rem);
+      line-height: 1.2;
+      color: var(--ink);
+      margin-bottom: 1.25rem;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--ink-light);
+      max-width: 500px;
+      margin: 0 auto 2.5rem;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: var(--rust);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.9rem 2.25rem;
+      border-radius: 3px;
+      font-size: 1rem;
+      letter-spacing: 0.03em;
+      transition: background 0.15s;
+    }
+    .cta-btn:hover { background: var(--rust-dark); }
+    .cta-sub {
+      display: block;
+      margin-top: 0.75rem;
+      font-size: 0.8rem;
+      color: var(--ink-light);
+    }
+
+    /* ── DIVIDER ─────────────────────────────────────────── */
+    .divider {
+      border: none;
+      border-top: 1px solid var(--rule);
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* ── FEATURES ────────────────────────────────────────── */
+    .features {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+    }
+    .features-heading {
+      text-align: center;
+      font-size: 0.8rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--rust);
+      margin-bottom: 3rem;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+    @media (min-width: 600px) {
+      .feature-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .feature-card {
+      background: var(--card-bg);
+      border-radius: 6px;
+      padding: 2rem 1.75rem;
+    }
+    .feature-tab {
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--rust);
+      margin-bottom: 0.6rem;
+    }
+    .feature-card h3 {
+      font-size: 1.25rem;
+      color: var(--ink);
+      margin-bottom: 0.75rem;
+      line-height: 1.3;
+    }
+    .feature-card p {
+      font-size: 0.95rem;
+      color: var(--ink-light);
+    }
+
+    /* ── QUOTE BAND ──────────────────────────────────────── */
+    .quote-band {
+      background: var(--rust);
+      color: #fff;
+      text-align: center;
+      padding: 3.5rem 1.5rem;
+    }
+    .quote-band blockquote {
+      font-size: clamp(1.2rem, 3.5vw, 1.6rem);
+      max-width: 620px;
+      margin: 0 auto;
+      line-height: 1.5;
+      font-style: italic;
+    }
+    .quote-band cite {
+      display: block;
+      margin-top: 1rem;
+      font-size: 0.85rem;
+      font-style: normal;
+      opacity: 0.8;
+    }
+
+    /* ── BETA SECTION ────────────────────────────────────── */
+    .beta {
+      text-align: center;
+      padding: 5rem 1.5rem;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+    .beta h2 {
+      font-size: clamp(1.5rem, 4vw, 2.2rem);
+      color: var(--ink);
+      margin-bottom: 1rem;
+      line-height: 1.3;
+    }
+    .beta p {
+      color: var(--ink-light);
+      margin-bottom: 2rem;
+    }
+
+    /* ── FOOTER ──────────────────────────────────────────── */
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--ink-light);
+    }
+    footer a { color: var(--rust); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    .footer-links { display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="index.html">Tag</a>
+    <div class="nav-links">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="hero-eyebrow">Coming soon to iPhone</p>
+    <h1>Your pet's everything.</h1>
+    <p>One daily ritual. A journal, vet records, travel mode, and a printed yearbook — all in one beautifully simple app.</p>
+    <a class="cta-btn" href="mailto:nalhamzy@gmail.com?subject=Tag%20Beta">Join the Beta</a>
+    <span class="cta-sub">Free to join. No spam. Just a heads-up when Tag launches.</span>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- FEATURES -->
+  <section class="features">
+    <p class="features-heading">Four tabs. One complete life.</p>
+    <div class="feature-grid">
+
+      <div class="feature-card">
+        <p class="feature-tab">Today</p>
+        <h3>One line a day becomes a year's story.</h3>
+        <p>Tap a mood. Write a note. Log the day. Tag turns 365 small moments into your pet's annual printed yearbook — mailed to your door every January. No other pet app does this.</p>
+      </div>
+
+      <div class="feature-card">
+        <p class="feature-tab">Records</p>
+        <h3>Every vaccine. Every vet visit. Always ready.</h3>
+        <p>Store vaccines, medications, and vet visits in one secure vault. Set reminders before anything goes overdue. Share a clean record summary with any vet, boarding facility, or groomer in seconds.</p>
+      </div>
+
+      <div class="feature-card">
+        <p class="feature-tab">Travel</p>
+        <h3>USDA APHIS forms, pre-filled in 60 seconds.</h3>
+        <p>Flying with your dog? Driving to the EU? Tag reads your stored records and pre-fills health certificates, TRACES documentation, and airline pet forms. What used to take 45 minutes now takes one tap.</p>
+      </div>
+
+      <div class="feature-card">
+        <p class="feature-tab">Book</p>
+        <h3>A printed book. On your shelf. Forever.</h3>
+        <p>At year's end, every journal entry, weight milestone, and mood log is laid out in an 80-page hardcover and mailed to you. Physical. Permanent. The thing you'll be glad you started on day one.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- QUOTE BAND -->
+  <div class="quote-band">
+    <blockquote>
+      "The only pet app that turns everyday moments into something you keep forever."
+      <cite>Tag — Pet Journal &amp; Records</cite>
+    </blockquote>
+  </div>
+
+  <!-- BETA CTA -->
+  <section class="beta">
+    <h2>Be the first to know when Tag launches.</h2>
+    <p>Tag is in development. Drop your email and we will send you one message when it is live on the App Store — nothing else.</p>
+    <a class="cta-btn" href="mailto:nalhamzy@gmail.com?subject=Tag%20Beta">Get early access</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+      <a href="mailto:nalhamzy@gmail.com">Contact</a>
+    </div>
+    <p style="margin-top: 0.75rem;">&copy; 2026 Ideal Intelligence. Tag is not affiliated with Apple Inc.</p>
+  </footer>
+
+</body>
+</html>

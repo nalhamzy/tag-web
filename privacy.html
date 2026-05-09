@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Tag: Pet Journal & Records</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: #F7F2E9;
+      color: #2C2C2C;
+      line-height: 1.75;
+      padding: 2rem 1rem;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 2rem; color: #B06A47; margin-bottom: 0.25rem; }
+    .meta { font-size: 0.85rem; color: #888; margin-bottom: 2rem; }
+    h2 { font-size: 1.2rem; color: #B06A47; margin-top: 2.5rem; margin-bottom: 0.5rem; }
+    p { margin-bottom: 1rem; }
+    ul { margin: 0 0 1rem 1.5rem; }
+    li { margin-bottom: 0.5rem; }
+    a { color: #B06A47; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 1.5rem; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 0.6rem 0.75rem; border-bottom: 1px solid #E0D8CC; }
+    th { background: #EDE7D9; font-weight: bold; }
+    footer { margin-top: 3rem; font-size: 0.8rem; color: #999; border-top: 1px solid #E0D8CC; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">Tag — Pet Journal &amp; Records &nbsp;|&nbsp; Last updated: 2026-05-09 &nbsp;|&nbsp; Contact: <a href="mailto:nalhamzy@gmail.com">nalhamzy@gmail.com</a></p>
+
+  <p>Tag is a pet life management app made by Ideal Intelligence. We take your privacy seriously and want to be transparent about what data we collect, why we collect it, and how you can control it. This policy is written in plain language — if anything is unclear, email us and we will explain it.</p>
+
+  <h2>1. What we collect and why</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Data type</th>
+        <th>What specifically</th>
+        <th>Why</th>
+        <th>Linked to you?</th>
+        <th>Used for tracking?</th>
+        <th>Source</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Contact info</td>
+        <td>Email address</td>
+        <td>Account creation and login. You can use the app anonymously (no email required) until you choose to upgrade to a named account.</td>
+        <td>Yes</td>
+        <td>No</td>
+        <td>Firebase Auth (when you link an email account)</td>
+      </tr>
+      <tr>
+        <td>Pet profile data</td>
+        <td>Pet name, species, breed, date of birth, microchip ID</td>
+        <td>Core app functionality — displaying your pet's profile, personalising reminders, and pre-filling travel documents.</td>
+        <td>Yes</td>
+        <td>No</td>
+        <td>Entered by you; stored in Firebase Firestore</td>
+      </tr>
+      <tr>
+        <td>Journal entries and photos</td>
+        <td>Daily mood, text note (up to 180 characters), optional photo (Tag+ subscribers only)</td>
+        <td>Core app functionality — the daily journal and annual printed yearbook.</td>
+        <td>Yes</td>
+        <td>No</td>
+        <td>Entered by you; stored in Firebase Firestore and Firebase Storage</td>
+      </tr>
+      <tr>
+        <td>Vet records and weights</td>
+        <td>Vaccine records, vet visit notes, medication dates, weight logs</td>
+        <td>Core app functionality — health record vault, due-date reminders, travel form pre-fill.</td>
+        <td>Yes</td>
+        <td>No</td>
+        <td>Entered by you; stored in Firebase Firestore</td>
+      </tr>
+      <tr>
+        <td>Crash data</td>
+        <td>Stack traces, device model, OS version, app version, time of crash</td>
+        <td>Identifying and fixing bugs. Crash data does not include your journal entries, pet name, or any personally identifiable information.</td>
+        <td>No (anonymised)</td>
+        <td>No</td>
+        <td>Firebase Crashlytics (automatic)</td>
+      </tr>
+      <tr>
+        <td>Usage analytics</td>
+        <td>Screen views, feature taps, session duration, anonymised device identifier</td>
+        <td>Understanding which features are used most so we can improve the app. No data is sold or shared with advertisers.</td>
+        <td>No (anonymised)</td>
+        <td>No</td>
+        <td>Firebase Analytics (automatic)</td>
+      </tr>
+      <tr>
+        <td>Purchase history</td>
+        <td>Which Tag+ or travel-pack products you have purchased; subscription status</td>
+        <td>Verifying your entitlements so the app unlocks the right features. We never see your card number — that stays with Apple.</td>
+        <td>Yes</td>
+        <td>No</td>
+        <td>RevenueCat (processes App Store receipts)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. What we do NOT collect</h2>
+  <ul>
+    <li>Your precise GPS location (we request coarse location only if you open the Nearby tab; we never track your location in the background).</li>
+    <li>Your name, phone number, or physical address.</li>
+    <li>Your payment card details (Apple handles payment; we never see it).</li>
+    <li>Any data about you as a person — all health-related data in Tag describes your <em>pet</em>, not you.</li>
+    <li>Browsing history, contacts, microphone audio, or any other data unrelated to pet care.</li>
+  </ul>
+
+  <h2>3. How your data is stored and protected</h2>
+  <p>All data is stored in Google Firebase (Firestore and Firebase Storage), which uses industry-standard encryption in transit (TLS 1.2+) and at rest (AES-256). Your data is stored in Firebase's US-based data centres by default. Access is restricted by security rules so only your account can read or write your pet data.</p>
+  <p>Tag uses <strong>anonymous authentication by default</strong> — you can use the app without giving us an email address. Your data is tied to an anonymous account ID generated on first launch. If you uninstall and reinstall without linking an email, that anonymous ID is lost and your data becomes inaccessible (it is not automatically deleted, but it is orphaned). We encourage you to link an email in Settings to protect your data.</p>
+
+  <h2>4. Third-party services we use</h2>
+  <ul>
+    <li><strong>Google Firebase</strong> (Alphabet Inc.) — data storage, authentication, crash reporting, analytics. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a>.</li>
+    <li><strong>RevenueCat</strong> (RevenueCat, Inc.) — subscription and in-app purchase management. <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat Privacy Policy</a>.</li>
+    <li><strong>Apple App Store</strong> — payment processing for subscriptions and in-app purchases. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</li>
+  </ul>
+  <p>We do not sell your data to any third party. We do not share your pet data, journal entries, or any personally identifiable information with advertisers.</p>
+
+  <h2>5. Children's privacy</h2>
+  <p>Tag is not directed at children under 13. We do not knowingly collect data from children under 13. If you believe your child has provided personal information through Tag, contact us at <a href="mailto:nalhamzy@gmail.com">nalhamzy@gmail.com</a> and we will delete it.</p>
+
+  <h2>6. Your rights (GDPR and CCPA)</h2>
+  <p>Depending on where you live, you may have the following rights regarding your personal data:</p>
+  <ul>
+    <li><strong>Access</strong> — request a copy of the data we hold about you.</li>
+    <li><strong>Correction</strong> — ask us to correct inaccurate data.</li>
+    <li><strong>Deletion</strong> — ask us to delete your account and all associated data (see below).</li>
+    <li><strong>Portability</strong> — ask for your data in a machine-readable format.</li>
+    <li><strong>Objection</strong> — object to processing for analytics purposes.</li>
+    <li><strong>Opt out of sale</strong> (CCPA) — we do not sell personal information; this right is already satisfied.</li>
+  </ul>
+  <p>To exercise any of these rights, email <a href="mailto:nalhamzy@gmail.com">nalhamzy@gmail.com</a> with "Privacy Request" in the subject line. We will respond within 30 days.</p>
+
+  <h2>7. How to delete your data</h2>
+  <p><strong>In-app:</strong> Go to Settings → Account → Delete Account. This permanently deletes your account and all associated pet data from our servers within 30 days. This action cannot be undone.</p>
+  <p><strong>By email:</strong> Email <a href="mailto:nalhamzy@gmail.com">nalhamzy@gmail.com</a> with "Delete my account" in the subject line and include the email address associated with your account. We will process the request within 30 days.</p>
+
+  <h2>8. Notifications</h2>
+  <p>Tag sends daily journal reminders as local notifications (scheduled on your device — no server involved). We also send push notifications for upcoming vaccine due dates and streak recovery reminders. You can disable all notifications at any time in iOS Settings → Notifications → Tag.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>We may update this Privacy Policy from time to time. We will post the updated version here with a new "Last updated" date. If we make material changes, we will notify you in the app. Your continued use of Tag after the updated date constitutes acceptance of the new policy.</p>
+
+  <h2>10. Contact us</h2>
+  <p>Ideal Intelligence<br />
+  Email: <a href="mailto:nalhamzy@gmail.com">nalhamzy@gmail.com</a></p>
+
+  <footer>
+    &copy; 2026 Ideal Intelligence. All rights reserved.
+    &nbsp;&bull;&nbsp; <a href="index.html">Home</a>
+    &nbsp;&bull;&nbsp; <a href="support.html">Support</a>
+  </footer>
+
+</body>
+</html>
